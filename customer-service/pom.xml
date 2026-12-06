@@ -8,12 +8,12 @@
         <version>4.1.1</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>halima.idouaksim</groupId>
+    <groupId>io.github.abdoheddaya</groupId>
     <artifactId>customer-service</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>customer-service</name>
     <description>customer-service</description>
-    <url/>
+    <url>https://github.com/abdoheddaya/ecom-ms-app</url>
     <licenses>
         <license/>
     </licenses>
@@ -21,10 +21,9 @@
         <developer/>
     </developers>
     <scm>
-        <connection/>
-        <developerConnection/>
-        <tag/>
-        <url/>
+        <connection>scm:git:https://github.com/abdoheddaya/ecom-ms-app.git</connection>
+        <developerConnection>scm:git:git@github.com:abdoheddaya/ecom-ms-app.git</developerConnection>
+        <url>https://github.com/abdoheddaya/ecom-ms-app</url>
     </scm>
     <properties>
         <java.version>21</java.version>
